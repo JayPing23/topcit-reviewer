@@ -1,0 +1,9 @@
+# local test output and assistant notes: not part of the project
+.playwright-mcp/
+.remember/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log

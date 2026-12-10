@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOPCIT Reviewer</title>
+  <meta name="description" content="A guided TOPCIT reviewer for the four technical modules: lessons, practice questions, module exams and a final mock exam. Runs offline in the browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%232f6fed' stroke-width='5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%232f6fed'/%3E%3C/svg%3E">
+  <script>
+    // Apply the saved or system theme before the page paints.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('topcit-theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="4.5"/><circle cx="16" cy="16" r="4" fill="currentColor"/></svg>TOPCIT Reviewer</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Learn</a>
+      <a href="#/practice" data-nav="practice">Practice</a>
+      <a href="#/exam" data-nav="exam">Exams</a>
+      <a href="#/progress" data-nav="progress">Progress</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+    <button class="theme-btn" id="theme" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg><span>Dark mode</span></button>
+  </header>
+  <div class="resume" id="resume" hidden><p>You have a test in progress.</p><a class="btn small primary" href="#/exam/run">Resume test</a></div>
+  <main id="app" tabindex="-1"></main>
+  <footer class="foot no-print" id="foot"></footer>
+  <noscript><p class="noscript">This reviewer needs JavaScript. Turn it on in your browser settings and reload the page.</p></noscript>
+
+  <!-- Plain scripts (not modules) so the site also works when opened straight from the file system. -->
+  <script src="data/m1.js"></script>
+  <script src="data/m2.js"></script>
+  <script src="data/m3.js"></script>
+  <script src="data/m4.js"></script>
+  <script src="js/credits.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
