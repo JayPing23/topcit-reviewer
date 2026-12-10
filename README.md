@@ -9,6 +9,8 @@ scored out of 1000 like the real TOPCIT.
 
 **372 questions · 41 lessons · 4 modules · 8 question types · no install, no internet, no database**
 
+### ▶ Open it online: **https://jayping23.github.io/topcit-reviewer/**
+
 ![Home page: the learning route drawn as a four-line metro map](docs/screenshots/home-light.png)
 
 ---
@@ -35,6 +37,8 @@ scored out of 1000 like the real TOPCIT.
 ## Quick start
 
 You only need a web browser (Chrome, Edge, Firefox, Brave or Safari). Nothing to install, no internet needed.
+
+**Online (fastest)**: open **https://jayping23.github.io/topcit-reviewer/** in any browser, on a computer or a phone.
 
 **Windows (one click)**
 
